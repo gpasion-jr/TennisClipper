@@ -32,6 +32,9 @@ jobs:
             CODE_SIGNING_ALLOWED=NO \
             clean build
 
+      - name: Verify Info.plist inside app bundle
+        run: plutil -p build/Build/Products/Release-iphoneos/TennisClipper.app/Info.plist
+
       - name: Package IPA
         run: |
           mkdir -p Payload

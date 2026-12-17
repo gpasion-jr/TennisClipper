@@ -12,14 +12,25 @@ targets:
       - path: Sources
     info:
       path: Sources/Info.plist
+      properties:
+        CFBundleShortVersionString: "0.1.1"
+        CFBundleVersion: "2"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSCameraUsageDescription: "TennisClipper needs camera access to record matches."
+        NSMicrophoneUsageDescription: "TennisClipper needs microphone access to record audio and detect racket hits."
+        NSPhotoLibraryAddUsageDescription: "TennisClipper saves recorded match clips to your Photos library."
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.gpasionjr.tennisclipper
-        MARKETING_VERSION: "0.1"
-        CURRENT_PROJECT_VERSION: "1"
+        MARKETING_VERSION: "0.1.1"
+        CURRENT_PROJECT_VERSION: "2"
         SWIFT_VERSION: "5.0"
         TARGETED_DEVICE_FAMILY: "1"
         GENERATE_INFOPLIST_FILE: NO
         CODE_SIGNING_ALLOWED: NO
         CODE_SIGNING_REQUIRED: NO
-        CODE_SIGN_IDENTITY: ""
+        CODE_SIGNING_IDENTITY: ""
